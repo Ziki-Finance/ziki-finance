@@ -1,0 +1,6 @@
+node_modules/
+!.env.example
+data/
+*.log
+.DS_Store
+config.bat
